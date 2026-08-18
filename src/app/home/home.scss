@@ -1,0 +1,271 @@
+#home {
+    background-color: black;
+
+    .actividades {
+        text-align: center;
+        color: white;
+        padding: 50px 0;
+
+        h2 {
+            font-size: 40px;
+            font-family: var(--font-family-montserrat);
+            font-weight: var(--font-montserrat-bold);
+        }
+
+        p {
+            font-size: 30px;
+            font-family: var(--font-family-montserrat);
+            font-weight: var(--font-montserrat-light);
+            max-width: 600px;
+            text-align: center;
+            margin: 0 auto;
+            padding-top: 20px;
+        }
+    }
+
+    hr {
+        color: red;
+        background-color: red;
+    }
+
+    .button {
+        width: 90%;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding-top: 40px;
+
+        .d-block {
+            display: block;
+            margin-top: 25px;
+            margin-bottom: 25px;
+        }
+    }
+
+    .logo-footer {
+        max-width: 900px;
+        margin: 0 auto;
+        border-top: 3px solid #FF3036;
+        padding-top: 30px;
+        margin-top: 50px;
+        padding-bottom: 50px;
+    }
+}
+
+.modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    overflow-y: auto;
+    /* Permite scroll si el contenido es alto */
+}
+
+.modal-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 500px;
+    max-height: 90vh;
+    /* Máximo 90% de la altura de la ventana */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.3s ease-in-out;
+    overflow-y: auto;
+    /* Habilita scroll interno si el contenido es muy alto */
+    position: relative;
+}
+
+/* Estilos para la cabecera del modal */
+.modal-header {
+    display: none; // Oculta el encabezado del modal para el formulario
+}
+
+/* Estilos para el botón de cierre */
+.close-button {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #333;
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    z-index: 1001;
+}
+
+/* Estilos para el formulario dentro del modal */
+.modal-content {
+    padding: 30px;
+    position: relative;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 8px;
+    font-family: var(--font-family-montserrat);
+    font-weight: var(--font-montserrat-regular);
+}
+
+.form-group small {
+    display: block;
+    font-size: 12px;
+    color: #666;
+    margin-top: -5px;
+    margin-bottom: 5px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="tel"],
+.form-group input[type="email"],
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+    color: #333;
+}
+
+.form-group input::placeholder {
+    color: #999;
+}
+
+.radio-group label,
+.checkbox-group label {
+    display: inline-block;
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+.radio-group div {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.radio-group input[type="radio"],
+.checkbox-group input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.checkbox-group label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.modal-footer {
+    text-align: center;
+    border-top: none;
+    padding-top: 0;
+    margin-top: 0;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #FF3036;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.error-message {
+    color: #ff3a3a;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* (Opcional) Animación de entrada */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+.form-group.invalid input,
+.form-group.invalid select,
+.form-group.invalid .radio-group,
+.form-group.invalid .checkbox-group {
+    border: 1px solid #ff3a3a;
+    border-radius: 4px;
+}
+
+.radio-group.invalid div,
+.checkbox-group.invalid label {
+    border: 1px solid #ff3a3a;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+
+.form {
+    font-family: var(--font-family-montserrat);
+    font-weight: var(--font-montserrat-regular);
+
+
+}
+
+#submit {
+    background-color: #FF3036;
+    padding: 10px 50px;
+    color: white;
+    font-family: var(--font-family-montserrat);
+    font-weight: var(--font-montserrat-bold);
+    border: 0;
+    cursor: pointer;
+}
+
+
+
+.beneficios-container{
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin: auto;
+}
+
+.beneficios-texto{
+  width: 50%;
+}
+
+.beneficios-img{
+  width: 50%;
+  text-align: center;
+}
+
+.beneficios-img img{
+  max-width: 100%;
+}
+
+.beneficios-texto h2{
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+}

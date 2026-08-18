@@ -1,0 +1,76 @@
+<div id="home">
+  <app-banner></app-banner>
+  <app-table-summary-home></app-table-summary-home>
+  <app-cronometro></app-cronometro>
+
+
+  <app-gallery-carousel></app-gallery-carousel>
+
+  <div class="text-center button">
+    <app-button-with-image class="d-block" (clickEvent)="openModal()" [text]="'INSCRIPCIÓN'" [color]="'#fff'"
+      [bg_color]="'#FF3036'"></app-button-with-image>
+
+  </div>
+
+
+  <div class="actividades">
+    <h2>Piloto Honda a cargo de las clases</h2>
+  </div>
+
+  <app-piloto></app-piloto>
+
+  <div class="text-center button">
+    <app-button-with-image class="d-block" (clickEvent)="openModal()" [text]="'INSCRIPCIÓN'" [color]="'#fff'"
+      [bg_color]="'#FF3036'"></app-button-with-image>
+
+  </div>
+
+  <app-line-up></app-line-up>
+
+
+  <div class="text-center button">
+    <app-button-with-image class="d-block" (clickEvent)="ir_financiamiento()" [text]="'FINANCIAMIENTO'" [color]="'#fff'"
+      [bg_color]="'#FF3036'"></app-button-with-image>
+
+  </div>
+
+  <!--
+  <app-prohonda-gratis></app-prohonda-gratis>
+  
+  <app-slider-modelos></app-slider-modelos>
+
+
+  <app-apparel-oficial></app-apparel-oficial>
+  <app-sponsors></app-sponsors>
+ -->
+<div class="beneficios-container">
+  
+  <div class="beneficios-texto">
+    <h2>
+      Accede a beneficios como descuentos por galón en las estaciones de servicio Primax
+    </h2>
+  </div>
+
+  <div class="beneficios-img">
+    <img src="assets/img/beneficios.png" alt="Beneficios Primax">
+  </div>
+
+</div>
+
+<app-reels></app-reels>
+
+ 
+
+ <div class="text-center logo-footer">
+    <img src="assets/img/logo-honda-white.png" alt="Logo">
+  </div>
+</div>
+
+<!-- MODAL -->
+<div *ngIf="isModalOpen" class="modal-backdrop" (click)="onBackdropClick($event)">
+  <div class="modal-content" (click)="$event.stopPropagation()">
+    <button class="close-button" (click)="closeModal()">&times;</button>
+
+    <app-form (formSuccess)="closeModal()"></app-form>
+  </div>
+</div>

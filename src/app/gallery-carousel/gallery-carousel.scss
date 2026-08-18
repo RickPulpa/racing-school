@@ -1,0 +1,100 @@
+/* CONTENEDOR */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* TITULO */
+h2 {
+  font-size: 40px;
+  font-family: var(--font-family-montserrat);
+  font-weight: var(--font-montserrat-bold);
+  color: white;
+  margin: 30px 0;
+  text-align: center;
+}
+
+/* CARRUSEL */
+.gallery-carousel {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  cursor: grab;
+  -webkit-overflow-scrolling: touch; /* Mejor scroll en dispositivos móviles */
+  
+  /* Ocultar scrollbar */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  
+  &:active {
+    cursor: grabbing;
+  }
+}
+
+/* ITEM */
+.gallery-item {
+  flex: 0 0 auto;
+  height: 350px;
+  
+  /* Asegurar que todas las imágenes tengan el mismo ancho */
+  &:first-child {
+    margin-left: 0;
+  }
+}
+
+/* IMAGEN */
+.gallery-item img {
+  height: 100%;
+  width: auto;
+  display: block;
+  object-fit: contain;
+  
+  /* Prevenir selección y arrastre nativo */
+  user-select: none;
+  -webkit-user-drag: none;
+  -webkit-user-select: none;
+  pointer-events: auto;
+}
+
+/* Mejora para la experiencia de arrastre */
+.gallery-modal{
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0, 0, 0, 0.584);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:9999;
+}
+
+/* botón cerrar */
+.modal-close{
+  position:absolute;
+  top:20px;
+  right:20px;
+  background:transparent;
+  border:none;
+  color:white;
+  font-size:32px;
+  cursor:pointer;
+  line-height:1;
+}
+
+.modal-close:hover{
+  opacity:.7;
+}
+
+.gallery-modal img{
+  max-width:90%;
+  max-height:90%;
+  object-fit:contain;
+}

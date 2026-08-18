@@ -1,0 +1,19 @@
+#spotify {
+    min-height: 100vh;
+    background: url('../../assets/img/spotify-background.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+
+    iframe {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+}

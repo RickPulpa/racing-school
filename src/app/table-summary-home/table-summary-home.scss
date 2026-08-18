@@ -1,0 +1,125 @@
+.container {
+    margin: 20px auto;
+    width: 90%;
+    max-width: 1000px;
+    border: 3px solid #ff0000;
+    box-sizing: border-box;
+    color: white;
+    font-family: var(--font-family-montserrat);
+    font-weight: var(--font-montserrat-bold);
+}
+
+.header-box {
+    display: flex;
+    border-bottom: 3px solid #ff0000;
+}
+
+.date-box {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-right: 3px solid #ff0000;
+    padding: 20px 0;
+}
+
+.day {
+    font-size: 1.5em;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.number {
+    font-size: 4em;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.month {
+    font-size: 1.5em;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.info-box {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+}
+
+.time-box,
+.location-box {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    padding-left: 20px;
+}
+
+.time-box {
+    border-bottom: 3px solid #ff0000;
+}
+
+.icon {
+    font-size: 1.5em;
+    margin-right: 10px;
+}
+
+.time,
+.location {
+    font-size: 2em;
+    font-weight: 700;
+}
+
+.location {
+    line-height: 1.2;
+}
+
+.footer-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.footer-box .icon {
+    font-size: 2em;
+}
+
+.footer-box .text {
+    font-size: 2em;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .header-box {
+        flex-direction: column;
+    }
+
+    .date-box,
+    .info-box {
+        width: 100%;
+        border-right: none;
+        border-bottom: 3px solid #ff0000;
+    }
+
+    .time-box {
+        border-top: 3px solid #ff0000;
+    }
+
+    .number {
+        font-size: 4em;
+    }
+
+    .day,
+    .month,
+    .time,
+    .location,
+    .footer-box .text {
+        font-size: 1.2em;
+    }
+}
+

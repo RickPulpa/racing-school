@@ -1,0 +1,167 @@
+<form [formGroup]="registrationForm" (ngSubmit)="onSubmit()">
+
+  <!-- Nombre -->
+  <div class="form-group" [class.invalid]="isInvalid('nombre')">
+    <label>Nombre y apellido</label>
+    <input type="text" formControlName="nombre" placeholder="Nombre y apellido">
+  </div>
+
+  <!-- Email -->
+  <div class="form-group" [class.invalid]="isInvalid('email')">
+    <label>Email</label>
+    <input type="email" formControlName="email" placeholder="Email">
+  </div>
+
+  <!-- Celular -->
+  <div class="form-group" [class.invalid]="isInvalid('celular')">
+    <label>Celular</label>
+    <input type="tel" formControlName="celular" maxlength="9">
+  </div>
+
+  <!-- DNI -->
+  <div class="form-group" [class.invalid]="isInvalid('dni')">
+    <label>DNI</label>
+    <input type="text" formControlName="dni" maxlength="8">
+  </div>
+
+  <!-- Distrito -->
+  <div class="form-group" [class.invalid]="isInvalid('distrito')">
+    <label>Distrito</label>
+
+    <select formControlName="distrito">
+
+      <option value="">Seleccione un distrito</option>
+
+      <option *ngFor="let d of distritos" [value]="d">
+        {{d}}
+      </option>
+
+    </select>
+
+  </div>
+
+  <!-- Fecha -->
+  <div class="form-group" [class.invalid]="isInvalid('fecha')">
+    <label>Fecha disponible</label>
+
+    <select formControlName="fecha">
+
+      <option value="">Seleccione una fecha</option>
+
+      <option *ngFor="let f of fechas" [value]="f.value">
+        {{f.label}}
+      </option>
+
+    </select>
+
+  </div>
+
+  <!-- Movilización -->
+  <div class="form-group" [class.invalid]="isInvalid('movilizacion')">
+    <label>¿Cómo te movilizas actualmente?</label>
+
+    <select formControlName="movilizacion">
+
+      <option value="">Selecciona una opción</option>
+
+      <option *ngFor="let m of movilizaciones" [value]="m">
+        {{m}}
+      </option>
+
+    </select>
+
+  </div>
+
+  <!-- Dedicación -->
+  <div class="form-group" [class.invalid]="isInvalid('dedicacion')">
+
+    <label>¿Qué tiempo puedes dedicarle a una clase?</label>
+
+    <select formControlName="dedicacion">
+
+      <option value="">Selecciona una opción</option>
+
+      <option *ngFor="let d of dedicaciones" [value]="d">
+        {{d}}
+      </option>
+
+    </select>
+
+  </div>
+
+  <!-- Modelo -->
+  <div class="form-group">
+    <label>¿Qué modelo es?</label>
+    <input type="text" formControlName="modelo">
+  </div>
+
+  <!-- Tipo Moto -->
+  <div class="form-group" [class.invalid]="isInvalid('tipomoto')">
+
+    <label>¿Qué tipo de moto deseas aprender?</label>
+
+    <select formControlName="tipomoto">
+
+      <option value="">Selecciona una opción</option>
+
+      <option *ngFor="let t of tiposMoto" [value]="t.value">
+        {{t.label}}
+      </option>
+
+    </select>
+
+  </div>
+
+  <!-- Checkboxes -->
+
+  <div class="form-group checkbox-group">
+
+    <label>
+
+      <input type="checkbox" formControlName="politica">
+
+He leído y acepto la 
+
+
+      <a href="https://cdn-motos-honda.b-cdn.net/wp-content/uploads/2025/07/POL%C3%8DTICA-DE-PRIVACIDAD-Honda.pdf"
+         target="_blank">
+
+Política de Privacidad .
+      </a>
+
+    </label>
+
+    <label>
+
+      <input type="checkbox" formControlName="info_producto">
+
+Solicito de manera previa e informada el tratamiento de mis datos personales para recibir información sobre este producto, a través de los canales de contacto proporcionados (teléfono y/o email).
+
+
+    </label>
+
+    <label>
+
+      <input type="checkbox" formControlName="publicidad">
+
+Solicito de manera libre, previa, informada, expresa e inequívoca el tratamiento de mis datos personales para el envío de publicidad y prospección comercial por parte de Honda.
+
+
+    </label>
+
+    <label>
+
+      <input type="checkbox" formControlName="perfilamiento">
+
+Autorizo de manera libre, previa, informada, expresa e inequívoca el tratamiento de mis datos personales la elaboración de perfiles que permitan personalizar publicidad comercial, conforme a mis intereses.
+
+
+    </label>
+
+  </div>
+
+  <div class="modal-footer">
+    <button type="submit" class="submit-button">ENVIAR</button>
+  </div>
+
+</form>

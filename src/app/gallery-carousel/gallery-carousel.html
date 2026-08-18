@@ -1,0 +1,31 @@
+<div class="container">
+
+  <h2>GALERÍA</h2>
+
+  <div class="gallery-carousel"
+       #carousel
+       (mousedown)="startDrag($event)"
+       (mouseleave)="endDrag()"
+       (mouseup)="endDrag()"
+       (mousemove)="moveDrag($event)">
+
+    <div class="gallery-item" *ngFor="let img of infiniteImages">
+      <img [src]="img" alt="gallery" (click)="openModal(img)">
+    </div>
+
+  </div>
+
+</div>
+
+<!-- MODAL -->
+<div class="gallery-modal" *ngIf="selectedImage" (click)="closeModal()">
+
+  <button class="modal-close" (click)="closeModal(); $event.stopPropagation()">
+    ✕
+  </button>
+
+  <img [src]="selectedImage"
+       alt="gallery"
+       (click)="$event.stopPropagation()">
+
+</div>

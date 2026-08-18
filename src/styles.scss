@@ -1,0 +1,316 @@
+:root {
+    /* Montserrat Regular/Italic */
+    --font-montserrat-thin: 100;
+    --font-montserrat-extralight: 200;
+    --font-montserrat-light: 300;
+    --font-montserrat-regular: 400;
+    --font-montserrat-medium: 500;
+    --font-montserrat-semibold: 600;
+    --font-montserrat-bold: 700;
+    --font-montserrat-extrabold: 800;
+    --font-montserrat-black: 900;
+
+    /* Fuente principal */
+    --font-family-montserrat: 'Montserrat', sans-serif;
+}
+
+
+
+
+
+/* You can add global styles to this file, and also import other style files */
+* {
+    padding: 0;
+    margin: 0;
+}
+
+/* Para mostrar solo en desktop (pantallas > 768px) */
+.desktop-only {
+    display: block;
+    /* o flex, grid, etc. */
+}
+
+@media (max-width: 768px) {
+    .desktop-only {
+        display: none;
+    }
+}
+
+/* Para mostrar solo en mobile (pantallas <= 768px) */
+.mobile-only {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .mobile-only {
+        display: block;
+        /* o flex, grid, etc. */
+    }
+}
+
+.text-center{
+    text-align: center;
+}
+
+body{
+    background-color: black;
+}
+
+
+
+.poppins-thin {
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+.poppins-extralight {
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+.poppins-light {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.poppins-medium {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.poppins-semibold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.poppins-bold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.poppins-extrabold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.poppins-black {
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.poppins-thin-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: italic;
+}
+
+.poppins-extralight-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: italic;
+}
+
+.poppins-light-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.poppins-regular-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.poppins-medium-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.poppins-semibold-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.poppins-bold-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.poppins-extrabold-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: italic;
+}
+
+.poppins-black-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-style: italic;
+}
+
+
+/* Alumni Sans - normal weights */
+.alumni-thin {
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+.alumni-extralight {
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+.alumni-light {
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.alumni-regular {
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.alumni-medium {
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.alumni-semibold {
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.alumni-bold {
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* Alumni Sans - italic weights */
+.alumni-thin-italic {
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 100;
+    font-style: italic;
+}
+
+.alumni-extralight-italic {
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 200;
+    font-style: italic;
+}
+
+.alumni-light-italic {
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.alumni-regular-italic {
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.alumni-medium-italic {
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.alumni-semibold-italic {
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.alumni-bold-italic {
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+
+/* Cairo - normal weights */
+.cairo-extra-light {
+    font-family: "Cairo", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+.cairo-light {
+    font-family: "Cairo", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.cairo-regular {
+    font-family: "Cairo", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.cairo-medium {
+    font-family: "Cairo", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.cairo-semibold {
+    font-family: "Cairo", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.cairo-bold {
+    font-family: "Cairo", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.cairo-extra-bold {
+    font-family: "Cairo", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.cairo-black {
+    font-family: "Cairo", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.cairo-extra-black {
+    font-family: "Cairo", sans-serif;
+    font-weight: 1000;
+    font-style: normal;
+}
+
+
+.imagen-popup {
+    max-width: 1000px;
+    width: 100%;
+}

@@ -1,0 +1,28 @@
+#sponsors {
+    .container {
+        max-width: 1000px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 0 10px; // padding lateral más pequeño para móviles
+        box-sizing: border-box; // importante para incluir padding en el ancho
+
+        .row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); // siempre 4 columnas
+            gap: 10px; // pequeño para que no rompa el width
+        }
+
+        .item {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            img {
+                max-width: 90%; // para que no se estiren al 100% y no se pixelen
+                height: auto;
+                object-fit: contain;
+                display: block;
+            }
+        }
+    }
+}

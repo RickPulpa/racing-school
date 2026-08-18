@@ -1,0 +1,35 @@
+<div class="linea mx-auto background-motos">
+  <div class="container-fluid text-center">
+    <img
+      style="width: 30%;"
+      class="tittle_slider_motos mb-4"
+      src="assets/img/slider/Lanzamientos.webp"
+      alt="tittle_slider_motos"
+    >
+  </div>
+
+  <div class="slider-container">
+    <!-- 🔹 items dinámicos -->
+    <a
+      *ngFor="let item of sliderData; let i = index"
+      [href]="i === currentIndex ? item.link : null"
+      class="slider-item"
+      [ngClass]="getClass(i)"
+      (click)="i !== currentIndex && $event.preventDefault(); currentIndex = i"
+    >
+      <img [src]="item.motoImg" class="moto-img" />
+      <img [src]="item.logoImg" class="logo-img" [style.width]="item.width" />
+        <span class="button_ver_mas">Ver Más</span>
+
+    </a>
+
+
+    <!-- 🔹 flechas -->
+    <button class="slider-arrow left" (click)="showPrev()">
+      <img src="assets/img/slider/FLECHA-IZQUIERDA.webp" alt="izquierda" >
+    </button>
+    <button class="slider-arrow right" (click)="showNext()">
+      <img src="assets/img/slider/FLECHA-DERECHA.webp" alt="derecha" >
+    </button>
+  </div>
+</div>

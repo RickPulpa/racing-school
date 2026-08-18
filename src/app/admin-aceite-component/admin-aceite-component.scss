@@ -1,0 +1,383 @@
+$yellow: #EDC10B;
+$red: #df0000;
+$white: #fff;
+$grey: #f9f9f9;
+$dark-grey: #333;
+$border: #ddd;
+
+
+
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-top: 50px;
+
+    p {
+        color: #EDC10B;
+        text-align: center;
+        font-size: 36px;
+    }
+
+    h3 {
+        color: #EDC10B;
+        margin: 0;
+        margin-top: 40px;
+        span {
+
+            color: white;
+        }
+    }
+
+    ul {
+        max-width: 600px;
+        margin: 0 auto;
+        display: flex;
+        padding-top: 40px;
+        /* Usamos Flexbox */
+        flex-wrap: wrap;
+        /* Permitir que los elementos se ajusten a múltiples líneas */
+        gap: 20px;
+        /* Espaciado entre los elementos */
+        padding-left: 15px;
+        padding-right: 15px;
+
+        li {
+            list-style-type: none;
+            background-color: #df0000;
+            color: white;
+            border: 4px solid white;
+            flex: 1 1 calc(33.33% - 20px);
+            /* Tamaño dinámico: 3 por fila */
+            max-width: 50%;
+            /* Limitar el ancho máximo */
+            text-align: center;
+            font-size: 30px;
+            padding: 20px;
+            transition: all 0.3s;
+            cursor: pointer;
+
+            /* Centramos el contenido */
+            display: flex;
+            /* Usamos Flexbox dentro de <li> */
+            align-items: center;
+            /* Centrado vertical */
+            justify-content: center;
+            /* Centrado horizontal */
+            text-align: center;
+            /* Asegura que el texto sea centrado */
+            min-height: 100px;
+            /* Agregamos altura mínima para uniformidad */
+
+            margin: 0 auto;
+
+            &:hover {
+                background-color: #EDC10B;
+                color: black;
+            }
+        }
+    }
+
+
+    .modalForm {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+
+        .modal-content {
+            background: rgba(0, 0, 0, 0);
+            padding: 20px;
+            border-radius: 5px;
+            text-align: center;
+            width: 80%;
+            max-width: 1350px;
+            position: relative;
+
+
+            max-height: calc(100vh - 150px);
+            overflow-y: scroll;
+            overflow-x: hidden;
+
+
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 8px;
+    font-family: var(--font-family-montserrat);
+    font-weight: var(--font-montserrat-regular);
+}
+
+.form-group small {
+    display: block;
+    font-size: 12px;
+    color: #666;
+    margin-top: -5px;
+    margin-bottom: 5px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="tel"],
+.form-group input[type="email"],
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+    color: #333;
+}
+
+.form-group input::placeholder {
+    color: #999;
+}
+
+.radio-group label,
+.checkbox-group label {
+    display: inline-block;
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+.radio-group div {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.radio-group input[type="radio"],
+.checkbox-group input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.checkbox-group label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+
+
+            .form {
+                max-width: 900px;
+                border: 4px solid white;
+                margin: 0 auto;
+                padding-top: 40px;
+                padding-bottom: 70px;
+                background-color: black;
+                position: relative;
+
+                @media only screen and (max-width: 620px) {
+                    padding-left: 20px;
+                    padding-right: 20px;
+                    height: calc(100vh - 260px);
+                    top: 0;
+                    overflow: scroll;
+                }
+
+                .close {
+                    position: absolute;
+                    top: 40px;
+                    right: 40px;
+                    background-color: black;
+                    cursor: pointer;
+                    z-index: 9999;
+
+                    @media only screen and (max-width: 620px) {
+                        // top: -50px;
+                        // right: 15px;
+                        top: 0;
+                        right: 0;
+                    }
+                }
+
+                h2 {
+                    color: #EDC10B;
+                    text-transform: uppercase;
+                    max-width: 530px;
+                    margin: 0 auto;
+                    font-size: 36px;
+                    text-align: center;
+
+                    @media only screen and (max-width: 620px) {
+                        font-size: 23px;
+                        padding-top: 20px;
+                    }
+                }
+
+                .preguntas {
+                    padding-top: 50px;
+                    max-width: 90%;
+                    margin: 0 auto;
+                   
+                    align-items: center;
+
+                    @media only screen and (max-width: 620px) {
+                        grid-template-columns: none;
+                        padding-top: 15px;
+                        gap: 10px 10px;
+                    }
+
+                    .pregunta {
+                        display: contents; // Permite integrar los hijos en el grid
+                    }
+
+                    label {
+                        text-align: left; // Alinea los labels a la derecha
+                        padding-right: 10px;
+                        color: white;
+                        font-size: 20px;
+
+                        @media only screen and (max-width: 620px) {
+                            text-align: left;
+                            font-size: 16px;
+                        }
+                    }
+
+                    input,
+                    select {
+
+                        padding: 8px;
+                        font-family: "Montserrat", serif;
+                        font-optical-sizing: auto;
+                        font-weight: 400;
+                        font-style: normal;
+                        text-transform: uppercase;
+                        color: black;
+                        font-weight: bold;
+                        font-size: 20px;
+                        box-sizing: border-box;
+
+                        @media only screen and (max-width: 620px) {
+                            font-size: 16px;
+                        }
+                    }
+                }
+
+                .checkbox {
+                    grid-column: 1 / -1; // Los checkboxes ocupan todo el ancho del formulario
+                    margin-top: 20px;
+                    text-align: left;
+
+                    .item {
+                        display: flex; // Checkbox e información en la misma línea
+                        align-items: center; // Alinea verticalmente el checkbox con el texto
+                        padding-top: 10px;
+                        padding-bottom: 10px;
+
+                        input {
+                            margin-right: 10px; // Espaciado entre el checkbox y el texto
+                        }
+
+                        span {
+                            color: white;
+                            font-size: 16px; // Ajuste del tamaño del texto
+                            line-height: 1.5; // Mejor legibilidad
+
+                            @media only screen and (max-width: 620px) {
+                                font-size: 14px;
+                            }
+
+                            a {
+                                color: white;
+                                text-decoration: underline; // Destacar enlaces
+                            }
+                        }
+                    }
+                }
+
+                
+              #submit {
+                        background-color: #DF0000;
+                        color: white;
+                        font-size: 20px;
+                        border: 3px solid white;
+                        padding: 8px 25px;
+                        cursor: pointer;
+                        transition: all 0.3s;
+
+                        @media only screen and (max-width: 620px) {
+                            font-size: 25px;
+                        }
+
+                        &:hover {
+                            background-color: #EDC10B;
+                            color: black;
+                            border-color: black;
+                        }
+                    }
+            }
+        }
+
+
+    }
+
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 1rem;
+        text-align: left;
+        margin-top: 50px;
+
+        thead {
+            background-color: $red;
+            color: white;
+
+            tr {
+                th {
+                    padding: 10px;
+                    border: 1px solid $border;
+                    text-transform: uppercase;
+                    font-size: 1rem;
+                }
+            }
+        }
+
+        tbody {
+            background-color: $white;
+
+            tr {
+                &:nth-child(even) {
+                    background-color: $grey;
+                }
+
+                &.cambio-aceite{
+                    background-color: $yellow;
+                    color: $dark-grey;
+                }
+
+                &:hover {
+                    background-color: $yellow;
+                    color: $dark-grey;
+                }
+
+                td {
+                    padding: 10px;
+                    border: 1px solid $border;
+                    font-size: 1rem;
+
+                    &.text-center {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}

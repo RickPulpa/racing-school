@@ -1,0 +1,194 @@
+/* PILOTOS */
+.pilotos {
+
+    font-family: "Poppins", sans-serif;
+
+  .pilotos__header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    padding: 20px 0 5px;
+  }
+
+  .piloto {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding-bottom: 40px;
+
+    &.piloto--adolfo {
+      background: url(../../assets/img/piloto-adolfo.webp) no-repeat;
+      background-size: cover;
+      height: 100dvh;
+      min-height: 700px;
+      background-position: center center;
+      /* max-height: 857px; */
+    }
+
+    &.piloto--ccecci {
+      background: url(../../assets/img/piloto-ccecci.webp) no-repeat;
+      background-size: cover;
+      height: 100dvh;
+      min-height: 700px;
+      background-position: center center;
+    }
+
+    .piloto__content {
+      max-width: 1200px;
+      margin: 0 auto;
+      color: #fff;
+
+      h3 {
+        font-size: 52px;
+        text-align: center;
+        font-weight: 600;
+        text-shadow: 4px 4px 0 rgba(0, 0, 0, 0.6);
+
+        span {
+          font-weight: 900;
+        }
+      }
+
+      .piloto__content__text {
+        padding: 20px;
+        border-radius: 12px;
+        border: 1px solid #fff;
+        margin: 20px 0;
+
+        p {
+          text-align: center;
+          font-size: 16px;
+          font-style: italic;
+          font-weight: 500;
+        }
+      }
+
+    .piloto__content__awards {
+      display: flex;
+      justify-content: center;  /* horizontal */
+      align-items: flex-start;  /* vertical arriba */
+
+
+        .award {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          margin: 0 20px;
+          gap: 8px;
+          width: 350px;
+          text-align: center;
+
+          h5 {
+            font-size: 15px;
+            font-weight: 900;
+          }
+
+          p {
+            font-size: 15px;
+            font-weight: 500;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .pilotos {
+    .piloto {
+      &.piloto--adolfo {
+        background-position: center center;
+      }
+
+      .piloto__content {
+        max-width: 100%;
+        padding: 0 20px;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .pilotos {
+    .pilotos__header {
+      img {
+        width: 80%;
+        max-width: 460px;
+      }
+    }
+
+    .piloto {
+      height: auto;
+      min-height: 100dvh;
+
+      &.piloto--adolfo {
+        background: url(../../assets/img/m-piloto-adolfo.webp) no-repeat center center;
+        background-size: cover;
+      }
+
+      &.piloto--ccecci {
+        background: url(../../assets/img/m-piloto-ccecci.webp) no-repeat center center;
+        background-size: cover;
+      }
+
+      .piloto__content {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 36px 20px 0;
+
+        h3 {
+          font-size: 25px;
+          text-align: left;
+          max-width: 235px;
+
+          span {
+            font-size: 35px;
+          }
+        }
+
+        .piloto__content__text {
+          padding: 12px 20px;
+
+          p {
+            font-size: 14px;
+          }
+        }
+
+        .piloto__content__awards {
+              display: flex;
+          flex-wrap: wrap;
+          justify-content: center; // centra las columnas
+          align-items: center;
+          gap: 10px;
+
+          .award {
+            margin: 10px 0;
+            max-width: 100%;
+            flex-direction: column;
+            text-align: center;
+            width: calc(50% - 10px); // 2 columnas
+            display: flex;
+            align-items: center;
+            justify-content: center; // centra el contenido interno si quieres
+
+            img {
+              width: 60px;
+            }
+
+            h5 {
+              font-size: 14px;
+            }
+
+            p {
+              font-size: 14px;
+            }
+          }
+        }
+
+      }
+    }
+  }
+}

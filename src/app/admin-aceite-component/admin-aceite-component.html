@@ -1,0 +1,177 @@
+<div class="container">
+    <p class="barlow-bold">Validar datos para cambio de aceite</p>
+    <ul class="opciones">
+        <li (click)="opcion.action()" class="barlow-bold" *ngFor="let opcion of opciones">{{opcion.name}}</li>
+    </ul>
+
+    <h3 class="barlow-bold">Cantidad de asistentes : <span>{{totalCambioAceite}}</span></h3>
+    <h3 class="barlow-bold">Cantidad de Registrados Total : <span>{{totalAsistentes}}</span></h3>
+
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr class="barlow-regular">
+                    <th>DOC</th>
+                    <th>Nombre</th>
+                    <th>Fecha de cambio de aceite</th>
+                    
+                    <th>¿Moto Honda?</th>
+                    <th>Modelo</th>
+
+                </tr>
+            </thead>
+            <tbody class="barlow-thin">
+                <tr *ngFor="let asistente of asistentes" [ngClass]="{
+                        'cambio-aceite': asistente.cambio_aceite == 1
+                    }">
+                    <td class="barlow-bold">{{ asistente.doc }}</td>
+                    <td>{{ asistente.nombres }}</td>
+                    <td>{{ asistente.fecha_cambio_aceite }}</td>
+                    
+                    <td>{{ asistente.moto_honda | uppercase }}</td>
+                    <td>{{ asistente.modelo_honda }}</td>
+
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+
+
+    <div class="modalForm" *ngIf="showModalForm" (click)="closeModalByModal($event)">
+        <div class="modal-content">
+            <form class="form" [formGroup]="registrationForm" (ngSubmit)="onSubmit()">
+                <span class="close" (click)="closeModalForm()">
+                    <img src="assets/img/modals/close.png" width="20" height="20">
+                </span>
+                <h2 class="barlow-black">Registro de asistente</h2>
+                <div class="preguntas">
+
+                    <!-- Nombre -->
+                    <div class="form-group" [class.invalid]="isInvalid('nombre')">
+                        <label>Nombre y Apellido</label>
+                        <input type="text" formControlName="nombre" placeholder="Ingresa tu nombre">
+                    </div>
+
+                    <!-- DNI/CE -->
+                    <div class="form-group" [class.invalid]="isInvalid('dni')">
+                        <label>DNI o CE</label>
+                        <input type="text" formControlName="dni" placeholder="Ingresa tu documento de identidad" maxlength="9">
+                    </div>
+
+                    <!-- Celular -->
+                    <div class="form-group" [class.invalid]="isInvalid('celular')">
+                        <label>Celular</label>
+                        <input type="tel" formControlName="celular" placeholder="Ingresa tu número de celular" maxlength="9">
+                    </div>
+
+                    <!-- Correo -->
+                    <div class="form-group" [class.invalid]="isInvalid('correo')">
+                        <label>Correo</label>
+                        <input type="email" formControlName="correo" placeholder="Ingresa tu correo">
+                    </div>
+
+                    <!-- Vehículo -->
+                    <div class="form-group" [class.invalid]="isInvalid('vehiculo')">
+                        <label>Tipo de vehículo</label>
+                        <select formControlName="vehiculo">
+                            <option value="">Elige</option>
+                            <option value="Auto">Auto</option>
+                            <option value="Moto">Moto</option>
+                            <option value="Ninguno">Ninguno</option>
+                        </select>
+                    </div>
+
+                    <!-- ¿Tu moto es Honda? -->
+                    <div *ngIf="registrationForm.get('vehiculo')?.value==='Moto'" class="form-group radio-group"
+                        [class.invalid]="isInvalid('motoHonda')">
+                        <label>¿Tu moto es Honda?</label>
+                        <div>
+                            <input type="radio" formControlName="motoHonda" value="si" id="honda-si">
+                            <label for="honda-si">Si</label>
+                        </div>
+                        <div>
+                            <input type="radio" formControlName="motoHonda" value="no" id="honda-no">
+                            <label for="honda-no">No</label>
+                        </div>
+                    </div>
+
+                    <!-- Modelo de Honda -->
+                    <div *ngIf="registrationForm.get('motoHonda')?.value==='si'" class="form-group"
+                        [class.invalid]="isInvalid('modeloHonda')">
+                        <label>Modelo de tu moto Honda</label>
+                        <select formControlName="modeloHonda">
+                            <option value="">Elige el modelo</option>
+
+                            <option value="AFRICA TWIN">AFRICA TWIN</option>
+                            <option value="CB100">CB100</option>
+                            <option value="CB125F TWISTER">CB125F TWISTER</option>
+                            <option value="CB190R">CB190R</option>
+                            <option value="CB300 TWISTER">CB300 TWISTER</option>
+                            <option value="CB350">CB350</option>
+                            <option value="CBR500R">CBR500R</option>
+                            <option value="CL500">CL500</option>
+                            <option value="CRF 300 Rally">CRF 300 Rally</option>
+                            <option value="CRF 300L">CRF 300L</option>
+                            <option value="CRF250R">CRF250R</option>
+                            <option value="CRF450R">CRF450R</option>
+                            <option value="CUATRIMOTO TRX250TE">CUATRIMOTO TRX250TE</option>
+                            <option value="CUATRIMOTO TRX420FE1J">CUATRIMOTO TRX420FE1J</option>
+                            <option value="DIO">DIO</option>
+                            <option value="ELITE 125">ELITE 125</option>
+                            <option value="GL125">GL125</option>
+                            <option value="GLH150">GLH150</option>
+                            <option value="NAVI">NAVI</option>
+                            <option value="NL125">NL125</option>
+                            <option value="NL125 Edición 50 aniversario">NL125 Edición 50 aniversario</option>
+                            <option value="NL150">NL150</option>
+                            <option value="NX190">NX190</option>
+                            <option value="NX500">NX500</option>
+                            <option value="PCX160">PCX160</option>
+                            <option value="Rebel CMX 500">Rebel CMX 500</option>
+                            <option value="Sahara">Sahara</option>
+                            <option value="Transalp 750">Transalp 750</option>
+                            <option value="WAVE110S CD">WAVE110S CD</option>
+                            <option value="WAVE110S SD">WAVE110S SD</option>
+                            <option value="X-BLADE">X-BLADE</option>
+                            <option value="XR150L">XR150L</option>
+                            <option value="XR190CT">XR190CT</option>
+                            <option value="XR190L">XR190L</option>
+                            <option value="Otros">Otros</option>
+                        </select>
+                    </div>
+
+                  
+
+                    <!-- Checkboxes -->
+                    <div class="form-group checkbox-group" [class.invalid]="isInvalid('aceptoPolitica')">
+                        <label>
+                            <input type="checkbox" formControlName="aceptoPolitica"> He leído y acepto la <a
+                                href="https://cdn-motos-honda.b-cdn.net/wp-content/uploads/2025/07/POLI%CC%81TICA-DE-PRIVACIDAD-Honda.pdf"
+                                target="_blank">Política de
+                                Privacidad.</a>
+                        </label>
+                        <label>
+                            <input type="checkbox" formControlName="aceptoDatos"> Solicito de manera previa e informada el
+                            tratamiento de mis datos personales para recibir información sobre este producto, a través de los
+                            canales de contacto proporcionados (teléfono y/o email).
+                        </label>
+                        <label>
+                            <input type="checkbox" formControlName="aceptoPublicidad"> Solicito de manera libre, previa,
+                            informada, expresa e inequívoca el tratamiento de mis datos personales para el envío de publicidad y
+                            prospección comercial por parte de Honda.
+                        </label>
+                    </div>
+
+                    <!-- Botón enviar -->
+                    <div class="modal-footer">
+                        <button  class="button" id="submit" type="submit">ENVIAR</button>
+                    </div>
+
+
+                </div>
+            </form>
+        </div>
+    </div>
+
+</div>

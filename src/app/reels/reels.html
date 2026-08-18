@@ -1,0 +1,30 @@
+<div id="reels-container">
+  <div id="reels">
+
+    <!-- Título -->
+    <div class="title">
+      <h3 class="poppins-bold ">No te lo <br> pierdas</h3>
+    </div>
+
+    <!-- Cards -->
+    <div class="cards">
+
+      <div 
+        class="reel-card"
+        *ngFor="let reel of reels"
+        (click)="goToReel(reel.url)"
+      >
+        <div class="reel-image">
+          <img [src]="'assets/img/reels/' + reel.thumbnail" alt="">
+        </div>
+
+        <div class="reel-info">
+          <p class="reel-title poppins-bold ">{{ reel.title }}</p>
+          <p class="reel-text poppins-light">{{ reel.text }}</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
